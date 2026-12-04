@@ -13,8 +13,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Mappedin",
-            url: "https://github.com/MappedIn/ios/releases/download/6.11.0/Mappedin.xcframework.zip",
-            checksum: "eb27605b4b5c6d262f57799bca8fae2786f93a7621f5757cc919d7c769c1daed"
+            url: "https://github.com/MappedIn/ios/releases/download/6.12.0/Mappedin.xcframework.zip",
+            checksum: "1428ee165c095679bf084cc74a5322efe3958bfd76d728e9cb09a3c6cc4a578c"
         )
     ]
 )
