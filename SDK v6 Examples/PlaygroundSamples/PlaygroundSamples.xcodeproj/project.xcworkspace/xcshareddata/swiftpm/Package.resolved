@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/MappedIn/ios",
       "state" : {
-        "revision" : "055787b774fd802dd10b1ea7482a850da311451b",
-        "version" : "6.11.0"
+        "revision" : "350c116e93e558c610274a4de575c0e404e9e6ca",
+        "version" : "6.12.0"
       }
     }
   ],
